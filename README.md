@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/best-horror-game-20261220-1600.svg)](https://make.fun)
+[![rank](https://make.fun/badge/best-horror-game-20261220-1600/CUCKOONETWORK/night-rules/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/best-horror-game-20261220-1600/CUCKOONETWORK/night-rules/reward.svg)](https://make.fun)
+
+参赛作品：[make.fun Best Horror Game](https://make.fun)
+
 # 夜班守则 Night Rules
 
 一款规则怪谈恐怖游戏：你是殡仪馆的夜班保安。值班室墙上贴着十条《夜班守则》，撑到早上 06:00 交班就能活着下班——但夜越深，墙上的字越不可信。
